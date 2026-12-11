@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "source": "Cartells oficials del 28 i 29 de novembre de 2026 i jornades anteriors verificades",
-  "note": "Transcripció visual. Dos partits sense equip identificable al catàleg no s'han assignat.",
+  "source": "Cartells oficials del 12 i 13 de desembre de 2026 i jornades anteriors verificades",
+  "note": "Transcripció visual. Dos partits del 12 i 13 de desembre sense equip identificable al catàleg no s'han assignat: C.D. Sant Vicenç P.B. - Stoitchkov i Collblanc - Veteranos.",
   "matches": [
     {
       "date": "2026-11-21",
@@ -377,6 +377,190 @@
       "team": "Juvenil C",
       "opponent": "Sector Montserratina U.D.",
       "venue": "Mpal Torre Roja",
+      "home": false
+    },
+    {
+      "date": "2026-12-12",
+      "time": "09:00",
+      "team": "PBSV Genuine Taronja",
+      "opponent": "Mollet",
+      "venue": "Mpal Germans Gonzalvo",
+      "home": false
+    },
+    {
+      "date": "2026-12-12",
+      "time": "11:00",
+      "team": "Alevín S12 C",
+      "opponent": "P.B. Cervelló",
+      "venue": "Mpal La Plana",
+      "home": false
+    },
+    {
+      "date": "2026-12-12",
+      "time": "11:30",
+      "team": "Prebenjamín S7 A",
+      "opponent": "Sant Andreu de la Barca",
+      "venue": "IEM Can Salvi",
+      "home": false
+    },
+    {
+      "date": "2026-12-12",
+      "time": "11:30",
+      "team": "Alevín S12 A",
+      "opponent": "U.E. Castelldefels",
+      "venue": "Mpal Els Canyars",
+      "home": false
+    },
+    {
+      "date": "2026-12-12",
+      "time": "12:00",
+      "team": "PBSV Genuine Grana",
+      "opponent": "U.E. Castellar",
+      "venue": "Mpal La Barruana",
+      "home": true
+    },
+    {
+      "date": "2026-12-12",
+      "time": "12:00",
+      "team": "Veteranas",
+      "opponent": "C.F. Pallejà",
+      "venue": "Mpal La Barruana",
+      "home": true
+    },
+    {
+      "date": "2026-12-12",
+      "time": "14:00",
+      "team": "Juvenil C",
+      "opponent": "Terlenka Barc",
+      "venue": "Mpal La Barruana",
+      "home": true
+    },
+    {
+      "date": "2026-12-12",
+      "time": "16:00",
+      "team": "Alevín S11 A",
+      "opponent": "Barcelona F.C.",
+      "venue": "Joan Gamper",
+      "home": false
+    },
+    {
+      "date": "2026-12-12",
+      "time": "17:45",
+      "team": "Juvenil Fem A",
+      "opponent": "Terlenka Barc",
+      "venue": "CEM Estruch",
+      "home": false
+    },
+    {
+      "date": "2026-12-12",
+      "time": "18:00",
+      "team": "Amateur A",
+      "opponent": "Pª U. Málaga",
+      "venue": "Mpal La Barruana",
+      "home": true
+    },
+    {
+      "date": "2026-12-12",
+      "time": "19:00",
+      "team": "Cadete S15",
+      "opponent": "P.B. Castellbisbal",
+      "venue": "Mpal Castellbisbal",
+      "home": false
+    },
+    {
+      "date": "2026-12-12",
+      "time": "20:00",
+      "team": "Amateur Fem B",
+      "opponent": "Fund. Esp. Hospitalet",
+      "venue": "Mpal La Barruana",
+      "home": true
+    },
+    {
+      "date": "2026-12-13",
+      "time": "09:00",
+      "team": "Benjamín S9 A",
+      "opponent": "Sant Andreu de la Barca",
+      "venue": "IEM Can Salvi",
+      "home": false
+    },
+    {
+      "date": "2026-12-13",
+      "time": "10:00",
+      "team": "Alevín S11 B",
+      "opponent": "Esparreguera",
+      "venue": "Mpal d'Esparreguera",
+      "home": false
+    },
+    {
+      "date": "2026-12-13",
+      "time": "10:00",
+      "team": "Infantil S13",
+      "opponent": "Vinyets Molí Vell",
+      "venue": "Mpal La Barruana",
+      "home": true
+    },
+    {
+      "date": "2026-12-13",
+      "time": "11:00",
+      "team": "PBSV Genuine Blau",
+      "opponent": "Barcelona C.F. Genuine",
+      "venue": "Joan Gamper",
+      "home": false
+    },
+    {
+      "date": "2026-12-13",
+      "time": "12:00",
+      "team": "Infantil S14",
+      "opponent": "C.D. Marianao Poblet",
+      "venue": "Mpal La Barruana",
+      "home": true
+    },
+    {
+      "date": "2026-12-13",
+      "time": "14:00",
+      "team": "Alevín S12 B",
+      "opponent": "Sector Montserratina",
+      "venue": "Mpal La Barruana",
+      "home": true
+    },
+    {
+      "date": "2026-12-13",
+      "time": "14:00",
+      "team": "Benjamín S10 A",
+      "opponent": "P. Barc. Anguera",
+      "venue": "Mpal La Barruana",
+      "home": true
+    },
+    {
+      "date": "2026-12-13",
+      "time": "16:00",
+      "team": "Amateur B",
+      "opponent": "P. Rec. Sant Feliu",
+      "venue": "Mpal La Barruana",
+      "home": true
+    },
+    {
+      "date": "2026-12-13",
+      "time": "16:00",
+      "team": "Amateur Fem A",
+      "opponent": "Capellades C.F.",
+      "venue": "Mpal Capellades",
+      "home": false
+    },
+    {
+      "date": "2026-12-13",
+      "time": "18:00",
+      "team": "Juvenil A",
+      "opponent": "Sant Just Desvern",
+      "venue": "Mpal La Barruana",
+      "home": true
+    },
+    {
+      "date": "2026-12-13",
+      "time": "19:00",
+      "team": "Juvenil B",
+      "opponent": "Sant Vicenç Assoc",
+      "venue": "Mpal La Guàrdia",
       "home": false
     }
   ]
